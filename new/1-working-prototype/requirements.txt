@@ -1,0 +1,11 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+sentence-transformers>=2.2
+torch>=2.0
+vaderSentiment>=3.3
+tqdm>=4.65
+matplotlib>=3.7
+# Optional: enables the LLM intention backend in magrs/intention.py
+# openai>=1.0
