@@ -203,6 +203,10 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Local pipeline artifacts and raw data (large; regenerate via cli.py build)
+new/1-working-prototype/outputs_local/
+new/1-working-prototype/data/*.json.gz
+
 # Ruff stuff:
 .ruff_cache/
 
